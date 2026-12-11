@@ -71,9 +71,10 @@ The simulation (`world/`, `entities/`) never touches the DOM, so tests drive the
 
 ### Music
 
-If `public/music/<track>.ogg` exists it is streamed. Otherwise a built-in chiptune synth plays the track from note patterns in `audio/music.ts`, which is also what the single-file build uses.
+The soundtrack in `public/music/*.ogg` (instrumental, AI-generated locally with the Solmara music models from text prompts) is streamed. If a file is missing or the browser can't play Ogg, a built-in chiptune synth plays the track from the note patterns in `audio/music.ts`. The single-file build uses the synth too.
 
 ## Credits
 
 Code, pixel art, story and synth music: made for this project.
+Soundtrack: generated for this project with the Solmara music models.
 Font: [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) by CodeMan38 (SIL Open Font License).

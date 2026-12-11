@@ -24,7 +24,7 @@ export class TitleScene implements Scene {
   }
 
   enter(): void {
-    this.game.music('map');
+    this.game.music('title');
   }
 
   update(dt: number): void {

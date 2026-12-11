@@ -189,6 +189,20 @@ export const MUSIC = {
     leadVol: 0.13,
     leadEcho: true,
   },
+  /** Calm title loop: the ending melody, a little brisker. */
+  title: {
+    bpm: 96,
+    lead: bars(
+      'G4 . C5 . E5 . . .',
+      'D5 . C5 . G4 . . .',
+      'A4 . C5 . F5 . . .',
+      'E5 . D5 . C5 . . .',
+    ),
+    bass: bars('C3 . . . G2 . . .', 'A2 . . . E2 . . .', 'F2 . . . C3 . . .', 'G2 . . . C3 . . .'),
+    leadWave: 'triangle',
+    leadVol: 0.12,
+    leadEcho: true,
+  },
 } satisfies Record<string, Song>;
 
 export type TrackName = keyof typeof MUSIC;
